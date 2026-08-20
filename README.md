@@ -27,6 +27,10 @@ https://sites.google.com/view/smartscholarshipinfo
 - Google Sites
 - Google Sites Template
 
+  ## 📸 Website Preview
+
+![Smart Scholarship Info](smart-scholarship-info.png)
+
 ## Team
 
 ### Hexa Tech
